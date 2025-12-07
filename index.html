@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ขอเป็นแฟน 💜</title>
+  <style>
+    body {
+      background-color: #e8d6ff;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .page { display: none; }
+    .active { display: block; }
+    .btn {
+      padding: 14px 28px;
+      font-size: 20px;
+      border: none;
+      border-radius: 12px;
+      margin: 16px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.08);
+    }
+    .btn-yes { background: #cfaeff; }
+    .btn-no { background: #d9c4ff; }
+  </style>
+</head>
+<body>
+
+  <!-- หน้า 1 -->
+  <div id="page1" class="page active">
+    <h2>🥺👉🏻👈🏻</h2>
+    <p>อ้วรไม่ขอสักที เพราะงั้น เค้าเลยทำสิ่งนี้มาให้คั่บ 💜</p>
+    <button class="btn btn-yes" onclick="go(2)">ไปต่อ</button>
+  </div>
+
+  <!-- หน้า 2 -->
+  <div id="page2" class="page">
+    <h1>💖 เค้าขออ้วรเป็นแฟนนะคั้บ 💖</h1>
+    <button class="btn btn-yes" onclick="go(3)">เป็น</button>
+    <button class="btn btn-no" onclick="go(4)">ไม่เป็น</button>
+  </div>
+
+  <!-- หน้า 3 – ถ้าตอบ “เป็น” -->
+  <div id="page3" class="page">
+    <h1>เย้! ดีใจมากเลยค้าบ 💕🎉</h1>
+  </div>
+
+  <!-- หน้า 4 – ถ้าตอบ “ไม่เป็น” -->
+  <div id="page4" class="page">
+    <h1>โอเคน้า งื้อออ 😢💔</h1>
+  </div>
+
+<script>
+  function go(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page' + page).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
